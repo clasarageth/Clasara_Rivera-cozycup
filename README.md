@@ -10,4 +10,29 @@
 - Easy navigation for users 
 
 ## Screen Captures 
+![Navigation Bar](img/ss/first.png) 
+This is the first thing that the user will see. The top contains navigation bar that allows users to quickly navigate through the website.
+
+![](img/ss/menu1.png)
+![](img/ss/menu2.png)
+
+This showcases the Menu of the Cafe.
+
+![](img/ss/about.png)
+Brief information about the Cafe.
+
+![](img/ss/contact.png)
+Contains contact information such as email and github. This allows users to reach out or give feedback..
+
+
 ## About the Authors
+<img src="img/authors/sheena.jpeg" style="width: 150;border-radius: 50%" >
+
+Sheena Marie C. Rivera  
+202380259@psu.palawan.edu.ph
+
+<img src="img/authors/g
+jayce.jpeg" style="width: 150;border-radius: 50%" >  
+
+Gethel Jayce M. Clasara  
+202380259@psu.palawan.edu.ph
