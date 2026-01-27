@@ -22,7 +22,7 @@ This showcases the Menu of the Cafe.
 Brief information about the Cafe.
 
 ![](img/ss/contact.png)
-Contains contact information such as email and github. This allows users to reach out or give feedback..
+Contains contact information such as email and github. This allows users to reach out or give feedback.
 
 
 ## About the Authors
@@ -31,8 +31,7 @@ Contains contact information such as email and github. This allows users to reac
 Sheena Marie C. Rivera  
 202380259@psu.palawan.edu.ph
 
-<img src="img/authors/g
-jayce.jpeg" style="width: 150;border-radius: 50%" >  
+<img src="img/authors/gjayce.jpeg" style="width: 150;border-radius: 50%" >  
 
 Gethel Jayce M. Clasara  
 202380259@psu.palawan.edu.ph
