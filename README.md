@@ -26,12 +26,12 @@ Contains contact information such as email and github. This allows users to reac
 
 
 ## About the Authors
-<img src="img/authors/sheena.jpeg" style="width: 150;border-radius: 50%" >
+<img src="img/authors/sheena.jpeg" style="width: 150px;border-radius: 50%" >
 
 Sheena Marie C. Rivera  
 202380259@psu.palawan.edu.ph
 
-<img src="img/authors/gjayce.jpeg" style="width: 150;border-radius: 50%" >  
+<img src="img/authors/gjayce.jpeg" style="width: 150px;border-radius: 50%" >  
 
 Gethel Jayce M. Clasara  
 202380259@psu.palawan.edu.ph
